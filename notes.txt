@@ -1,0 +1,12 @@
+setup.py : setup.py is used to configure and package your Python project so that it can be installed and distributed as a Python package.
+
+requirments.txt : It contains List of libraries and their versions requires for run our project. 
+So when other developer installed our project , initiallt he might not have download this libraries. So instead of installing each library seprately , developer easily install all require libraries using  ## pip install -r requirments.txt
+
+Day 1 : 
+1 - set up the githb { Repository }
+    a)new environment
+    b)setup.py
+    c)requirments.txt
+2. Src folder and build the package
+
